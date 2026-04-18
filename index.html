@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Login Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://assets.nflxext.com/us/ffe/siteui/common/icons/nficon2016.ico">
+</head>
+<body>
+    <div class="upper-container">
+        <header class="header">
+            <a href="#" class="logo">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix Logo" class="logo-svg">
+            </a>
+        </header>
+
+        <main class="login-body">
+            <div class="login-card">
+                <h1>Sign In</h1>
+                <form id="loginForm">
+                    <div class="input-container">
+                        <input type="text" id="email" required>
+                        <label for="email">Email or phone number</label>
+                    </div>
+                    <div class="input-container">
+                        <input type="password" id="password" required>
+                        <label for="password">Password</label>
+                    </div>
+                    <button type="submit" class="btn-signin">Sign In</button>
+                    
+                    <div class="form-help">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember" checked>
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#">Need help?</a>
+                    </div>
+                </form>
+
+                <div class="login-signup-now">
+                    New to Netflix? <a href="#">Sign up now</a>.
+                </div>
+
+                <div class="recaptcha-notice">
+                    <p>This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#">Learn more.</a></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-top">Questions? Call <a href="tel:000-800-919-1694">000-800-919-1694</a></p>
+            <ul class="footer-links">
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Help Centre</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Cookie Preferences</a></li>
+                <li><a href="#">Corporate Information</a></li>
+            </ul>
+            <div class="language-selector">
+                <select id="lang-select">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
